@@ -1,0 +1,22 @@
+{
+  "components\\estate\\Watcher.tsx -> ./watcher/WatcherGame": {
+    "id": 9084,
+    "files": [
+      "static/chunks/b536a0f1.6b8cd45be2d3d889.js",
+      "static/chunks/bd904a5c.8ce7c2fe81c44ebc.js",
+      "static/chunks/84.37f2384fa0e77409.js"
+    ]
+  },
+  "node_modules\\next\\dist\\client\\index.js -> ../pages/_app": {
+    "id": 5139,
+    "files": [
+      "static/chunks/139.7a5a8e93a21948c1.js"
+    ]
+  },
+  "node_modules\\next\\dist\\client\\index.js -> ../pages/_error": {
+    "id": 1646,
+    "files": [
+      "static/chunks/646.f342b7cffc01feb0.js"
+    ]
+  }
+}
